@@ -1,0 +1,9 @@
+{
+  "name": "rynoka-shiprocket-proxy",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs"
+  }
+}
